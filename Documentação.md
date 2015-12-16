@@ -1,6 +1,6 @@
 ## **Diagrama de Classe:**
 
-http://postimg.org/image/i8kszqxtj/d580fb61/
+http://postimg.org/image/i8kszqxtj/
 
 
 ## **Arquitetura:**
@@ -13,4 +13,3 @@ https://www.dropbox.com/s/9bjb3wldwh2jrb4/arquitetura.png?dl=0
 * **cln:** camada lógica de negócios. 
 * **cdp:** camada de domínio do problema.
 * **cgt**  camada de gestão de tarefas.
-
