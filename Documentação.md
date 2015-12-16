@@ -1,12 +1,12 @@
 ## **Diagrama de Classe:**
 
-http://postimg.org/image/i8kszqxtj/
+
 
 
 ## **Arquitetura:**
 O sistema utiliza a arquitetura em camadas que está subdivida da seguinte forma:
 
-https://www.dropbox.com/s/9bjb3wldwh2jrb4/arquitetura.png?dl=0
+
 
 ### **Legenda:**
 
