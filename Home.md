@@ -6,7 +6,7 @@ Este repositório contem um sistema de padaria que foi implementado para trabalh
 
 * Jdk >= 1.8
 * Maven >= 2
-* Git (Opcional)
+* Git >= 2.6 (Opcional)
 
 ## **Instruções:**
 
