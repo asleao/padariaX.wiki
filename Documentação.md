@@ -1,6 +1,6 @@
 ## **Diagrama de Classe:**
 
-![](https://www.dropbox.com/s/wo79tacc3etoprt/diagrama_classe.png?dl=0)
+http://postimg.org/image/i8kszqxtj/d580fb61/
 
 
 ## **Arquitetura:**
